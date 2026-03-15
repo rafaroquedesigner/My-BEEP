@@ -1,0 +1,7 @@
+{
+  "name": "My BEEP",
+  "description": "A smart inventory manager to track product expiry dates and reduce waste using barcode scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
